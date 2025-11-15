@@ -1,0 +1,21 @@
+server:
+  port: 9003
+
+spring:
+  application:
+    name: DashbaordProducer
+  cloud:
+    stream:
+
+      binders:
+        kafka:
+          type: kafka
+          environment:
+            spring.cloud.stream.kafka.binder.brokers: localhost:9092
+
+
+      bindings:
+        producer-out-0:
+          destination: dashboard-topic-input  # dashboard-input
+          binder: kafka
+

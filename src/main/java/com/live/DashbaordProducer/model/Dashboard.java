@@ -1,16 +1,11 @@
 package com.live.DashbaordProducer.model;
 
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
 
-//@Getter
-//@Setter
-//@NoArgsConstructor
-//@AllArgsConstructor
 public class Dashboard {
+
+//    @AsyncApiPayload // <- The annotation marker
     private String name;
+
     private String design;
 
     public String getName() {
